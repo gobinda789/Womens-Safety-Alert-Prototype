@@ -3,6 +3,7 @@
 > **Status:** working hardware prototype with a local alert interface. Cloud database, push notifications, real GPS and GSM fallback are in the design stage. Evaluation is in progress. No performance results are claimed yet.
 
 ![System architecture](docs/system_architecture.svg)
+![Circuit](docs/circuit.jpeg)
 
 ## Abstract
 
