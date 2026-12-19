@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" font-family="Arial, Helvetica, sans-serif">
+<defs>
+  <marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8z" fill="#333"/></marker>
+</defs>
+<rect width="900" height="600" fill="#ffffff"/>
+<text x="24" y="34" font-size="20" font-weight="bold" fill="#111">Alert state flow: Stage 1, Stage 2 and cancel</text>
+
+<!-- Idle -->
+<rect x="350" y="52" width="200" height="40" rx="20" fill="#eceff1" stroke="#455a64" stroke-width="2"/>
+<text x="450" y="77" font-size="13" text-anchor="middle" fill="#111">Idle: waiting for press</text>
+<line x1="450" y1="92" x2="450" y2="116" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+
+<!-- Long press -->
+<rect x="350" y="118" width="200" height="40" rx="6" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+<text x="450" y="143" font-size="13" text-anchor="middle" fill="#111">Button held for 2 s</text>
+<line x1="450" y1="158" x2="450" y2="180" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+
+<!-- Stage 1 -->
+<rect x="310" y="182" width="280" height="64" rx="6" fill="#ffebee" stroke="#c62828" stroke-width="2.5"/>
+<text x="450" y="206" font-size="13" font-weight="bold" text-anchor="middle" fill="#b71c1c">STAGE 1: alert sent</text>
+<text x="450" y="224" font-size="11" text-anchor="middle" fill="#111">1 vibration pulse · contact phones turn red</text>
+<text x="450" y="238" font-size="11" text-anchor="middle" fill="#111">location + running timer shown</text>
+<line x1="450" y1="246" x2="450" y2="268" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+
+<!-- Decision 1 -->
+<polygon points="450,270 550,315 450,360 350,315" fill="#fffde7" stroke="#f9a825" stroke-width="2"/>
+<text x="450" y="312" font-size="12" text-anchor="middle" fill="#111">Short press</text>
+<text x="450" y="328" font-size="12" text-anchor="middle" fill="#111">within 10 s?</text>
+<line x1="350" y1="315" x2="262" y2="315" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="306" y="308" font-size="11" fill="#333">Yes</text>
+<line x1="450" y1="360" x2="450" y2="382" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="458" y="374" font-size="11" fill="#333">No</text>
+
+<!-- Cancelled -->
+<rect x="80" y="287" width="180" height="56" rx="6" fill="#fff8e1" stroke="#f9a825" stroke-width="2"/>
+<text x="170" y="312" font-size="13" font-weight="bold" text-anchor="middle" fill="#111">Cancelled</text>
+<text x="170" y="330" font-size="11" text-anchor="middle" fill="#111">false alarm · 1 long pulse</text>
+
+<!-- Decision 2 -->
+<polygon points="450,384 560,434 450,484 340,434" fill="#fffde7" stroke="#f9a825" stroke-width="2"/>
+<text x="450" y="431" font-size="12" text-anchor="middle" fill="#111">Contact</text>
+<text x="450" y="447" font-size="12" text-anchor="middle" fill="#111">response?</text>
+
+<!-- Coming -->
+<line x1="340" y1="434" x2="262" y2="434" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="268" y="426" font-size="11" fill="#333">"I am coming"</text>
+<rect x="80" y="406" width="180" height="56" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="170" y="431" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b5e20">Help on the way</text>
+<text x="170" y="449" font-size="11" text-anchor="middle" fill="#111">device vibrates 2 pulses</text>
+
+<!-- Stage 2 -->
+<line x1="560" y1="434" x2="638" y2="434" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="730" y="490" font-size="10" text-anchor="end" fill="#333">Triggers: no reply in 60 s, both "Cannot help",</text>
+<text x="730" y="503" font-size="10" text-anchor="end" fill="#333">or manual press after the 10 s window</text>
+<rect x="640" y="398" width="200" height="72" rx="6" fill="#fff3e0" stroke="#e65100" stroke-width="2.5"/>
+<text x="740" y="422" font-size="13" font-weight="bold" text-anchor="middle" fill="#bf360c">STAGE 2: escalate</text>
+<text x="740" y="440" font-size="11" text-anchor="middle" fill="#111">Police / Control Center screen</text>
+<text x="740" y="456" font-size="11" text-anchor="middle" fill="#111">3 short vibration pulses</text>
+
+<!-- Reset -->
+<rect x="350" y="530" width="200" height="40" rx="20" fill="#eceff1" stroke="#455a64" stroke-width="2"/>
+<text x="450" y="555" font-size="13" text-anchor="middle" fill="#111">Reset, return to idle</text>
+<path d="M80 315 H56 V550 H348" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<path d="M170 462 V550" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M740 470 V550 H552" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+</svg>

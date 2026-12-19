@@ -1,0 +1,8 @@
+trial,metric,value,unit,conditions,notes
+1,alert_latency,,ms,AP mode / 1 phone / 2 m,
+2,alert_latency,,ms,AP mode / 1 phone / 2 m,
+1,confirmation_time,,ms,after "I am coming" tap,
+1,escalation_no_reply_60s,,pass/fail,no response from either contact,
+1,escalation_both_cannot_help,,pass/fail,both contacts decline,
+1,cancel_within_10s,,pass/fail,short press < 10 s,
+1,range,,m,distance where phone page stops updating,

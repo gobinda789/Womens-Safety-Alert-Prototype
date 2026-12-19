@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" font-family="Arial, Helvetica, sans-serif">
+<rect width="900" height="590" fill="#ffffff"/>
+<text x="24" y="34" font-size="20" font-weight="bold" fill="#111">Prototype circuit: ESP32 alert node</text>
+
+<!-- USB power -->
+<rect x="640" y="20" width="200" height="40" rx="8" fill="#fff8e1" stroke="#c62828" stroke-width="2"/>
+<text x="740" y="45" font-size="13" text-anchor="middle" fill="#111">USB 5 V (power bank / PC)</text>
+<path d="M640 40 H430 V80" fill="none" stroke="#c62828" stroke-width="2"/>
+
+<!-- ESP32 -->
+<rect x="340" y="80" width="180" height="400" rx="10" fill="#e3f2fd" stroke="#1565c0" stroke-width="2.5"/>
+<text x="430" y="104" font-size="15" font-weight="bold" text-anchor="middle" fill="#0d47a1">ESP32 DevKit</text>
+<g font-size="12" fill="#111">
+  <text x="350" y="124">GPIO 4</text>
+  <text x="350" y="254">GPIO 19</text>
+  <text x="350" y="344">GPIO 21</text>
+  <text x="350" y="444">GND</text>
+  <text x="510" y="124" text-anchor="end">3V3</text>
+  <text x="510" y="224" text-anchor="end">GPIO 18</text>
+  <text x="510" y="444" text-anchor="end">GND</text>
+</g>
+
+<!-- GND rail -->
+<line x1="60" y1="500" x2="860" y2="500" stroke="#2e7d32" stroke-width="4"/>
+<text x="60" y="522" font-size="12" font-weight="bold" fill="#2e7d32">Common GND</text>
+
+<!-- Push button on GPIO 4 -->
+<path d="M340 120 H100 V161" fill="none" stroke="#1565c0" stroke-width="2"/>
+<circle cx="100" cy="164" r="3" fill="#111"/>
+<circle cx="100" cy="196" r="3" fill="#111"/>
+<line x1="100" y1="196" x2="116" y2="168" stroke="#111" stroke-width="2"/>
+<path d="M100 199 V500" fill="none" stroke="#2e7d32" stroke-width="2"/>
+<text x="124" y="186" font-size="12" fill="#111">Push button</text>
+
+<!-- Buzzer 1 on GPIO 19 -->
+<path d="M340 250 H268" fill="none" stroke="#1565c0" stroke-width="2"/>
+<circle cx="240" cy="250" r="28" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="240" y="255" font-size="13" font-weight="bold" text-anchor="middle" fill="#111">BZ1</text>
+<text x="274" y="244" font-size="13" font-weight="bold" fill="#c62828">+</text>
+<path d="M212 250 H160 V500" fill="none" stroke="#2e7d32" stroke-width="2"/>
+
+<!-- Buzzer 2 on GPIO 21 -->
+<path d="M340 340 H268" fill="none" stroke="#1565c0" stroke-width="2"/>
+<circle cx="240" cy="340" r="28" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="240" y="345" font-size="13" font-weight="bold" text-anchor="middle" fill="#111">BZ2</text>
+<text x="274" y="334" font-size="13" font-weight="bold" fill="#c62828">+</text>
+<path d="M212 340 H190 V500" fill="none" stroke="#2e7d32" stroke-width="2"/>
+<text x="240" y="298" font-size="10" text-anchor="middle" fill="#555">active buzzers</text>
+
+<!-- ESP32 GND pins -->
+<path d="M340 440 V500" fill="none" stroke="#2e7d32" stroke-width="2"/>
+<path d="M520 440 V500" fill="none" stroke="#2e7d32" stroke-width="2"/>
+
+<!-- 3V3 to motor and diode -->
+<path d="M520 120 H700 V155" fill="none" stroke="#c62828" stroke-width="2"/>
+<circle cx="700" cy="120" r="3.5" fill="#c62828"/>
+<path d="M700 120 H780 V160" fill="none" stroke="#c62828" stroke-width="2"/>
+
+<!-- Motor -->
+<circle cx="700" cy="185" r="30" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="700" y="192" font-size="20" font-weight="bold" text-anchor="middle" fill="#111">M</text>
+<text x="660" y="182" font-size="12" text-anchor="end" fill="#111">Vibration</text>
+<text x="660" y="196" font-size="12" text-anchor="end" fill="#111">motor</text>
+<text x="712" y="146" font-size="11" fill="#c62828">red (+)</text>
+<text x="712" y="232" font-size="11" fill="#1565c0">blue (-)</text>
+<path d="M700 215 V300" fill="none" stroke="#1565c0" stroke-width="2"/>
+<circle cx="700" cy="250" r="3.5" fill="#1565c0"/>
+
+<!-- Flyback diode (band toward +) -->
+<line x1="768" y1="160" x2="792" y2="160" stroke="#111" stroke-width="3"/>
+<polygon points="768,195 792,195 780,160" fill="#111"/>
+<path d="M780 195 V250 H700" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="796" y="178" font-size="11" fill="#111">1N4007</text>
+<text x="796" y="192" font-size="11" fill="#555">band to +</text>
+
+<!-- Transistor -->
+<rect x="650" y="300" width="100" height="80" rx="6" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="2"/>
+<text x="705" y="330" font-size="13" font-weight="bold" text-anchor="middle" fill="#4a148c">NPN Q1</text>
+<text x="705" y="348" font-size="11" text-anchor="middle" fill="#4a148c">BC547 / 2N2222</text>
+<text x="708" y="316" font-size="11" fill="#4a148c">C</text>
+<text x="656" y="334" font-size="11" fill="#4a148c">B</text>
+<text x="708" y="374" font-size="11" fill="#4a148c">E</text>
+<path d="M700 380 V500" fill="none" stroke="#2e7d32" stroke-width="2"/>
+
+<!-- GPIO 18 through base resistor -->
+<path d="M520 220 H540 V340 H550" fill="none" stroke="#1565c0" stroke-width="2"/>
+<rect x="550" y="330" width="60" height="20" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="580" y="324" font-size="12" text-anchor="middle" fill="#111">1 kΩ</text>
+<path d="M610 340 H650" fill="none" stroke="#1565c0" stroke-width="2"/>
+
+<!-- GND junction dots -->
+<g fill="#2e7d32">
+  <circle cx="100" cy="500" r="4"/><circle cx="160" cy="500" r="4"/><circle cx="190" cy="500" r="4"/>
+  <circle cx="340" cy="500" r="4"/><circle cx="520" cy="500" r="4"/><circle cx="700" cy="500" r="4"/>
+</g>
+
+<!-- Notes -->
+<g font-size="11" fill="#444">
+  <text x="24" y="548">Wire colours: red = 3.3 V / 5 V supply, blue = signal, green = ground.  Motor is switched on the ground side by Q1; GPIO 18 drives the base through 1 kΩ.</text>
+  <text x="24" y="564">Buzzers are small active types (about 20-30 mA) driven directly from GPIO 19 / 21. Check transistor pinout: BC547 is C-B-E, P2N2222 is E-B-C.</text>
+  <text x="24" y="580">Prototype powered over USB. A battery version would need a 5 V boost converter (planned).</text>
+</g>
+</svg>
