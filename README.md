@@ -3,7 +3,6 @@
 > **Status:** working hardware prototype with a local alert interface. Cloud database, push notifications, real GPS and GSM fallback are in the design stage. Evaluation is in progress. No performance results are claimed yet.
 
 ![System architecture](docs/system_architecture.svg)
-![Project](docs/images/circuit.jpeg)
 
 ## Abstract
 
@@ -167,7 +166,6 @@ Report each timing metric as mean and standard deviation, with the test conditio
 5. Authentication and encrypted transport.
 6. Rechargeable battery with boost converter and low-battery warning.
 7. Alert history log and a proper police dashboard.
-8. Small usability study with volunteer testers.
 
 ## 10. Related work
 
