@@ -6,7 +6,7 @@
 
 ## Abstract
 
-In an emergency, the time and attention needed to unlock a phone, find a contact and speak can be the main barrier to asking for help. This work investigates a minimal-interaction alternative: a small wearable ESP32 node that raises an alert with a single deliberate action, gives the user haptic confirmation that someone has responded, and escalates automatically to a higher stage if no one does. The repository contains the prototype firmware, circuit and system design, a test plan and the planned extensions. The aim is to study how quickly and reliably an alert reaches a person who responds, and how false alarms can be handled without delaying real ones.
+In an emergency, the time and attention needed to unlock a phone, find a contact and speak can be the main barrier to asking for help. This work investigates a minimal-interaction alternative: a small wearable ESP32 node that raises an alert with a single deliberate action, gives the user haptic confirmation that someone has responded, and escalates automatically to a higher stage if no one does. The repository contains the prototype firmware, circuit and system design, a test plan and the planned extensions. The aim is to study how quickly and reliably an alert reaches a person who responds, and how false alarms can be handled  without delaying real ones.
 
 ## 1. Problem and motivation
 
